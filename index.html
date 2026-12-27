@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Quiz Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="quiz-container">
+
+        <div id="welcome-screen">
+            <h1>ONLINE QUIZ</h1>
+         <p>Created by Bhaathma E.D | Cyber Security Student</p>
+            <p>Test your knowledge with a simple quiz!</p>
+            <button id="start-btn">Start Quiz</button>
+        </div>
+
+        <div id="quiz-screen" class="hide">
+            <h2 id="question">Question</h2>
+            <p id="timer"> Time left: 30 seconds</p><div class="progress-container">
+        <div id="progress-bar"></div>
+           </div>
+
+
+            <div id="answer-buttons"></div>
+
+            <button id="next-btn" class="hide">Next</button>
+        </div>
+
+        <div id="result-screen" class="hide">
+            <h2>Quiz Completed!</h2>
+            <p id="score"></p>
+            <button id="restart-btn">Restart Quiz</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
